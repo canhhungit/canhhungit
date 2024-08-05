@@ -1,8 +1,10 @@
 <p><h1 align="center">Hey, I'm Hung Nguyen Canh 👋</h1></p>
 <p align="center">
+<a href="https://t.me/canhhungit">
+  <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" />
+</a>
 <a href="mailto:canhhungit@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail Logo"></a>
 <a href="https://www.facebook.com/canhhungit/" target="_blank"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook Logo"></a>
-<a href="https://www.linkedin.com/in/canhhungit/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Linkedin Logo"></a>
 </p>
 **⚙️ &nbsp;GitHub Analytics**
 
