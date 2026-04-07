@@ -4,7 +4,7 @@
     <b>Senior Full Stack Developer</b> | <b>Data Engineer</b> aspiring to become a <b>Solutions Architect</b>.
   </p>
   <p>
-    I specialize in architecting and building scalable, high-performance distributed systems using <b>C# (.NET)</b> and <b>Node.js</b>.
+    I specialize in designing high-concurrency, high-throughput systems — with deep focus on <b>bottleneck analysis</b>, <b>performance profiling</b>, and <b>scalability optimization</b> using <b>C# (.NET)</b> and <b>Node.js</b>.
   </p>
   <p>
     Passionate about <b>Data Engineering</b> and <b>Big Data</b> processing with <b>Python</b> and open-source tools.
@@ -20,62 +20,43 @@
   </p>
 </div>
 
+<br />
 
-## 🚀 Featured Projects
-
-### 🏠 [Tasky Kid](https://taskykid.com)
-> **Tasky Kid** is a gamified chore management platform designed to help children build positive habits. Features real-time task tracking and reward systems.
-
-### 🎵 [Zing MP3 Downloader](https://tainhac.io.vn)
-> High-performance Chrome extension for downloading high-quality audio from Zing MP3.
+<table width="100%">
+  <tr>
+    <td width="55%" valign="top">
+      <h3>🚀 Featured Projects</h3>
+      <ul>
+        <li><b><a href="https://stocklab.io.vn">StockLab</a></b>: Realistic VN stock trading simulator with real-time data, Shark Money Flow, and PWA support.</li>
+        <li><b><a href="https://taskykid.com">Tasky Kid</a></b>: Gamified chore management platform to help children build positive habits.</li>
+        <li><b><a href="https://tainhac.io.vn">Zing MP3 Downloader</a></b>: High-performance audio downloader for Zing MP3.</li>
+      </ul>
+    </td>
+    <td width="45%" valign="top">
+      <h3>📦 Open Source & Libraries</h3>
+      <ul>
+        <li><b><a href="https://www.nuget.org/packages/MiniUow/">MiniUow</a></b>: Lean & clean generic repository pattern and unit of work for .NET Core.</li>
+        <li><b><a href="https://www.npmjs.com/package/bulk-processor">bulk-processor</a></b>: Lightweight utility to process items in bulk with size/time constraints.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 <br />
 
 ## 🛠️ Technology Stack
 
-### Core & Backend
-![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=c-sharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-5C2D91?style=flat-square&logo=.net&logoColor=white)
-![NodeJS](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![Microservices](https://img.shields.io/badge/Microservices-181717?style=flat-square&logo=microservices&logoColor=white)
-![Event Driven](https://img.shields.io/badge/Event_Driven-FF6F00?style=flat-square&logo=eventbrite&logoColor=white)
-![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
-
-### Data Engineering & Big Data
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Apache Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
-![Apache NiFi](https://img.shields.io/badge/Apache_NiFi-017B8D?style=flat-square&logo=apachenifi&logoColor=white)
-![Airbyte](https://img.shields.io/badge/Airbyte-615EFF?style=flat-square&logo=airbyte&logoColor=white)
-![SAP Data Intelligence](https://img.shields.io/badge/SAP_Data_Intelligence-0FAAFF?style=flat-square&logo=sap&logoColor=white)
-
-### Storage & Databases
-![Postgres](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![ClickHouse](https://img.shields.io/badge/ClickHouse-FFCC01?style=flat-square&logo=clickhouse&logoColor=black)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=white)
-
-### DevOps & Infrastructure
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![PM2](https://img.shields.io/badge/PM2-2B037A?style=flat-square&logo=pm2&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white)
-![Logstash](https://img.shields.io/badge/Logstash-005571?style=flat-square&logo=logstash&logoColor=white)
-![Kibana](https://img.shields.io/badge/Kibana-005571?style=flat-square&logo=kibana&logoColor=white)
-
-### Frontend
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
-![Nuxt](https://img.shields.io/badge/Nuxt-00C58E?style=flat-square&logo=nuxtdotjs&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+| Category | Technologies |
+| :--- | :--- |
+| **Architecture** | ![Microservices](https://img.shields.io/badge/Microservices-181717?style=flat-square&logo=microservices&logoColor=white) ![Event Driven](https://img.shields.io/badge/Event_Driven-FF6F00?style=flat-square&logo=eventbrite&logoColor=white) |
+| **Core & Backend** | ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=c-sharp&logoColor=white) ![.NET](https://img.shields.io/badge/.NET-5C2D91?style=flat-square&logo=.net&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![NodeJS](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white) ![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white) |
+| **Data Engineering** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Apache Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white) ![Apache NiFi](https://img.shields.io/badge/Apache_NiFi-017B8D?style=flat-square&logo=apachenifi&logoColor=white) ![Airbyte](https://img.shields.io/badge/Airbyte-615EFF?style=flat-square&logo=airbyte&logoColor=white) ![SAP Data Intelligence](https://img.shields.io/badge/SAP_Data_Intelligence-0FAAFF?style=flat-square&logo=sap&logoColor=white) |
+| **Storage & DB** | ![Postgres](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![ClickHouse](https://img.shields.io/badge/ClickHouse-FFCC01?style=flat-square&logo=clickhouse&logoColor=black) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=white) |
+| **DevOps & Infra** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white) ![PM2](https://img.shields.io/badge/PM2-2B037A?style=flat-square&logo=pm2&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) |
+| **Observability** | ![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white) ![Logstash](https://img.shields.io/badge/Logstash-005571?style=flat-square&logo=logstash&logoColor=white) ![Kibana](https://img.shields.io/badge/Kibana-005571?style=flat-square&logo=kibana&logoColor=white) ![k6](https://img.shields.io/badge/k6-7D64FF?style=flat-square&logo=k6&logoColor=white) |
+| **Cloud & Mobile** | ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) |
+| **AI & Workflow** | ![ChatGPT](https://img.shields.io/badge/ChatGPT-74aa9c?style=flat-square&logo=openai&logoColor=white) ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![Antigravity](https://img.shields.io/badge/Antigravity-000000?style=flat-square&logo=ant-design&logoColor=white) ![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-23292f?style=flat-square&logo=githubcopilot&logoColor=white) ![Agentic Workflows](https://img.shields.io/badge/Agentic_Workflows-FF6F00?style=flat-square&logo=robot&logoColor=white) |
+| **Frontend** | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white) ![Nuxt](https://img.shields.io/badge/Nuxt-00C58E?style=flat-square&logo=nuxtdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white) |
 
 <!-- <br />
 
