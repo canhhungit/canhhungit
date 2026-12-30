@@ -4,7 +4,7 @@
     <b>Senior Full Stack Developer</b> | <b>Data Engineer</b> aspiring to become a <b>Solutions Architect</b>.
   </p>
   <p>
-    I specialize in designing high-concurrency, high-throughput systems — with deep focus on <b>bottleneck analysis</b>, <b>performance profiling</b>, and <b>scalability optimization</b> using <b>C# (.NET)</b> and <b>Node.js</b>.
+    I specialize in designing high-concurrency, high-throughput systems — with deep focus on <b>bottleneck analysis</b>, <b>performance profiling</b>, and <b>scalability optimization</b> using <b>Go</b>, <b>C# (.NET)</b>, and <b>Node.js</b>.
   </p>
   <p>
     Passionate about <b>Data Engineering</b> and <b>Big Data</b> processing with <b>Python</b> and open-source tools.
@@ -23,7 +23,7 @@
     <td width="55%" valign="top">
       <h3>🚀 Featured Projects</h3>
       <ul>
-        <li><b><a href="https://stocklab.io.vn">StockLab</a></b>: Realistic VN stock trading simulator with real-time data, Shark Money Flow, and PWA support.</li>
+        <li><b><a href="https://gialapchungkhoan.com">StockLab</a></b>: Realistic VN stock trading simulator with real-time data, Shark Money Flow, and PWA support.</li>
         <li><b><a href="https://taskykid.com">Tasky Kid</a></b>: Gamified chore management platform to help children build positive habits.</li>
         <li><b><a href="https://paysports.net/">Pay Sports</a></b>: Sports team fund management platform.</li>
       </ul>
@@ -35,6 +35,7 @@
         <li><b><a href="https://www.npmjs.com/package/bulk-processor">bulk-processor</a></b>: Lightweight utility to process items in bulk with size/time constraints.</li>
         <li><b><a href="https://open-vsx.org/extension/canhhungit/waiting-games">waiting-games</a></b>: A VS Code extension to play mini-games while waiting.</li>
         <li><b><a href="https://open-vsx.org/extension/canhhungit/projectdump">projectdump</a></b>: A VS Code extension to easily dump project files for AI context.</li>
+        <li><b><a href="https://github.com/canhhungit/stocklab-mcp">stocklab-mcp</a></b>: MCP server exposing real-time Vietnamese stock market data & analytics for AI agents.</li>
       </ul>
     </td>
   </tr>
